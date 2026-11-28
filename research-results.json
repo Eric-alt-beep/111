@@ -1,0 +1,260 @@
+{
+  "fixed": {
+    "trend-20-long": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": -0.11164492741144028,
+      "total": -0.20039768206937036,
+      "max_drawdown": -0.4683492932739731,
+      "rebalances": 350,
+      "daily_cost_fraction_sum_before_exit": 0.17483399222711637
+    },
+    "trend-20-both": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": -0.13874528434101685,
+      "total": -0.24585297138854567,
+      "max_drawdown": -0.602051313253364,
+      "rebalances": 690,
+      "daily_cost_fraction_sum_before_exit": 0.38429252763839256
+    },
+    "trend-60-long": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": -0.029099985080151214,
+      "total": -0.05426133674893918,
+      "max_drawdown": -0.3753683568670575,
+      "rebalances": 355,
+      "daily_cost_fraction_sum_before_exit": 0.13211717498285042
+    },
+    "trend-60-both": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": 0.04574284946430929,
+      "total": 0.08816791532929291,
+      "max_drawdown": -0.39002561280524406,
+      "rebalances": 690,
+      "daily_cost_fraction_sum_before_exit": 0.2782494670872804
+    },
+    "trend-120-long": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": -0.23024827715826923,
+      "total": -0.3900375319487128,
+      "max_drawdown": -0.4584138786562705,
+      "rebalances": 332,
+      "daily_cost_fraction_sum_before_exit": 0.12010827747313518
+    },
+    "trend-120-both": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": -0.3428446387190254,
+      "total": -0.5475676860321599,
+      "max_drawdown": -0.6136961286360165,
+      "rebalances": 690,
+      "daily_cost_fraction_sum_before_exit": 0.26636370656009484
+    },
+    "buffered-20-long": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": -0.16983107556629407,
+      "total": -0.2964483182468327,
+      "max_drawdown": -0.4286095299590902,
+      "rebalances": 206,
+      "daily_cost_fraction_sum_before_exit": 0.10267884915589516
+    },
+    "buffered-20-both": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": 0.016439845288320987,
+      "total": 0.031283632361701175,
+      "max_drawdown": -0.38148159617069666,
+      "rebalances": 427,
+      "daily_cost_fraction_sum_before_exit": 0.2371937839694969
+    },
+    "buffered-60-long": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": 0.00033291178024952295,
+      "total": 0.0006290023945847434,
+      "max_drawdown": -0.2645079232189469,
+      "rebalances": 295,
+      "daily_cost_fraction_sum_before_exit": 0.11750042024372809
+    },
+    "buffered-60-both": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": -0.11069681046886215,
+      "total": -0.19878475685214125,
+      "max_drawdown": -0.3914602317351812,
+      "rebalances": 585,
+      "daily_cost_fraction_sum_before_exit": 0.24093244106491737
+    },
+    "buffered-120-long": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": -0.24259067848661497,
+      "total": -0.4083818810716484,
+      "max_drawdown": -0.483573790900121,
+      "rebalances": 284,
+      "daily_cost_fraction_sum_before_exit": 0.10909521160789369
+    },
+    "buffered-120-both": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": -0.31349021172032765,
+      "total": -0.5086323497907831,
+      "max_drawdown": -0.5809943155780666,
+      "rebalances": 619,
+      "daily_cost_fraction_sum_before_exit": 0.24663106323048006
+    },
+    "reversal-3-long": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": -0.2685036243687864,
+      "total": -0.44603680367570087,
+      "max_drawdown": -0.4947151596900359,
+      "rebalances": 441,
+      "daily_cost_fraction_sum_before_exit": 0.3052043425530492
+    },
+    "reversal-3-both": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": -0.3802069431242515,
+      "total": -0.5949303421914249,
+      "max_drawdown": -0.6237187788478893,
+      "rebalances": 690,
+      "daily_cost_fraction_sum_before_exit": 0.6199839453414496
+    },
+    "reversal-7-long": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": -0.36049549017784344,
+      "total": -0.5702500276229222,
+      "max_drawdown": -0.6306759826764854,
+      "rebalances": 422,
+      "daily_cost_fraction_sum_before_exit": 0.23997412428327747
+    },
+    "reversal-7-both": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": -0.5202541840652692,
+      "total": -0.750314792596356,
+      "max_drawdown": -0.8187424433900107,
+      "rebalances": 690,
+      "daily_cost_fraction_sum_before_exit": 0.4806416614545214
+    },
+    "breakout-20-long": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": -0.11924250000478243,
+      "total": -0.21326731924110265,
+      "max_drawdown": -0.27001033926410956,
+      "rebalances": 111,
+      "daily_cost_fraction_sum_before_exit": 0.0996608062537724
+    },
+    "breakout-20-both": {
+      "start": "2025-01-01",
+      "end": "2026-11-22",
+      "days": 690,
+      "cagr": -0.0847475356514461,
+      "total": -0.1540469281639275,
+      "max_drawdown": -0.2613792014612605,
+      "rebalances": 238,
+      "daily_cost_fraction_sum_before_exit": 0.2169043329762352
+    }
+  },
+  "rolling": {
+    "start": "2025-01-01",
+    "end": "2026-11-22",
+    "days": 690,
+    "cagr": -0.23507976596757563,
+    "total": -0.3972499098830088,
+    "max_drawdown": -0.4864152754302412,
+    "rebalances": 472,
+    "daily_cost_fraction_sum_before_exit": 0.22981747153361526
+  },
+  "schedule": {
+    "2025-01-01": {
+      "factor": [
+        "buffered",
+        60,
+        "long"
+      ],
+      "training_total": 0.30471580390207453
+    },
+    "2025-04-01": {
+      "factor": [
+        "trend",
+        60,
+        "both"
+      ],
+      "training_total": 0.5856579637252486
+    },
+    "2025-07-01": {
+      "factor": [
+        "trend",
+        60,
+        "long"
+      ],
+      "training_total": 0.18137803480118686
+    },
+    "2025-10-01": {
+      "factor": [
+        "trend",
+        60,
+        "long"
+      ],
+      "training_total": 0.10840002952278871
+    },
+    "2026-01-01": {
+      "factor": [
+        "buffered",
+        120,
+        "both"
+      ],
+      "training_total": -0.017009869770865826
+    },
+    "2026-04-01": {
+      "factor": [
+        "reversal",
+        3,
+        "both"
+      ],
+      "training_total": 0.45848356596911377
+    },
+    "2026-07-01": {
+      "factor": [
+        "buffered",
+        120,
+        "both"
+      ],
+      "training_total": 0.22353416545312288
+    },
+    "2026-10-01": {
+      "factor": [
+        "trend",
+        20,
+        "long"
+      ],
+      "training_total": 0.1861897548403515
+    }
+  }
+}

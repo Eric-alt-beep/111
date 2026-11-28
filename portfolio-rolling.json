@@ -1,0 +1,78 @@
+{
+  "results": {
+    "start": "2025-01-01",
+    "end_exclusive": "2026-11-22",
+    "days": 690,
+    "cagr": -0.08798622255740751,
+    "total_return": -0.15969303873866514,
+    "max_drawdown": -0.2072189115598997,
+    "turnover_sum": 55.90418429970536,
+    "mean_absolute_exposure": 0.22333333333333333
+  },
+  "schedule": {
+    "2025-01-01": {
+      "variant": [
+        "trend_heavy",
+        "long",
+        false
+      ],
+      "training_total_return": 0.1721619262352494
+    },
+    "2025-04-01": {
+      "variant": [
+        "trend_heavy",
+        "long",
+        false
+      ],
+      "training_total_return": 0.21251324429522822
+    },
+    "2025-07-01": {
+      "variant": [
+        "reversal_heavy",
+        "long",
+        false
+      ],
+      "training_total_return": 0.07653719919402757
+    },
+    "2025-10-01": {
+      "variant": [
+        "reversal_heavy",
+        "long",
+        false
+      ],
+      "training_total_return": 0.007652664899565842
+    },
+    "2026-01-01": {
+      "variant": [
+        "cash",
+        "long",
+        false
+      ],
+      "training_total_return": 0.0
+    },
+    "2026-04-01": {
+      "variant": [
+        "trend_heavy",
+        "both",
+        false
+      ],
+      "training_total_return": 0.09230760708780505
+    },
+    "2026-07-01": {
+      "variant": [
+        "trend_heavy",
+        "both",
+        false
+      ],
+      "training_total_return": 0.04456493897057556
+    },
+    "2026-10-01": {
+      "variant": [
+        "trend_heavy",
+        "long",
+        false
+      ],
+      "training_total_return": 0.003131777954476611
+    }
+  }
+}
