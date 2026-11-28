@@ -6,6 +6,8 @@
 
 11 个指标构成的多因子组合及其滚动调权测试见 [PORTFOLIO.md](PORTFOLIO.md)。所有固定组合及滚动选择的估算年化均为负，仍不满足目标。
 
+美股 ETF 数据与动量策略的独立研究见 [us_equity/README.md](us_equity/README.md)。
+
 ## 因子与执行假设
 
 - 标的：OKX BTC-USDT-SWAP，以 USDT 计价的永续合约；不做空，目标名义仓位为账户权益的 0 倍或 1 倍。
